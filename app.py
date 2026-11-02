@@ -50,6 +50,8 @@ from src.visualization import (
     generate_distribution_comparison
 )
 from src.export import (
+import utils.transport
+import utils.session
     export_to_excel,
     export_to_pdf,
     generate_html_report,
